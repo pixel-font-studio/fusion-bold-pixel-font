@@ -10,9 +10,7 @@
 
 [「缝合像素字体」](https://github.com/TakWolf/fusion-pixel-font) 的算法粗黑体风格版本。
 
-> [!WARNING]
->
-> 这不是一个正式项目，仅用于测试，旨在提供思路和验证概念。
+这不是一个完美方案，但确实是一种简单快速的获得粗体效果的方法。
 
 ## 预览
 
@@ -73,14 +71,6 @@ result_bitmap = solid_bitmap.difference(shadow_bitmap)
 ```
 
 此时，等宽模式将不再对齐（原始为 6px * 2 = 12px，变换后变为 7px * 2 != 13px，差 1px）。
-
-## 笔者观点
-
-你能看到任何一种算法，生成的字形都不完美。
-
-这只是一个在没有粗体情况下的妥协方案，本人并不推荐。
-
-如果可能，你应该优先去尝试经过良好设计过的粗体，例如 [x8y12pxDenkiChip](https://github.com/hicchicc/x8y12pxDenkiChip)。
 
 ## 许可证
 
